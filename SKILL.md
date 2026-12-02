@@ -6,6 +6,11 @@ name: ks-listing
 description: "快手列表数据只读技能：关键词搜视频、博主作品与粉丝数据、视频评论，输出 JSON，不登录不发布。触发词：快手、Kuaishou、kwai、快手搜索、快手评论、快手博主。用户要查快手视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "快手列表数据｜作品列表·评论列表·搜索列表·按需取回"
+display_name_en: "Kuaishou Listing"
+description_zh: "快手列表数据只读技能（公开数据、无需登录快手账号）：关键词搜索按 --keyword 返回视频列表，含标题、发布时间、点赞、评论、收藏与 user.id、user.user_id、user.name；博主作品命令按主页链接或纯数字 user_id 取回作品列表；评论命令按视频链接取回评论列表（author_id、author_name、author_area 等评论者字段）。支持按最多点赞或最新发布排序、时间与时长筛选，输出结构化 JSON，便于整理作品列表、评论列表与搜索列表，可导入 Excel/BI 做爆款选题、竞品监控、KOL 筛选与评论舆情分析。需配置 GUAIKEI_API_TOKEN，不登录、不发布、不互动，仅公开数据。按量 Token 单次最多 10000 条；包月搜索 30、作品 50、评论 60 为上限，超限返回 PLAN_LIMIT（退出码 1，勿同参重试）。"
+description_en: "Read-only Kuaishou list data skill (public data, no Kuaishou login): keyword search by --keyword returns video lists with caption, publish time, likes, comments, favorites and user.id, user.user_id, user.name; creator posts by profile URL or numeric user_id returns post lists; comments by video URL returns comment lists with commenter fields such as author_id, author_name and author_area. Supports most-liked or latest sorting plus time and duration filters, structured JSON output for post lists, comment lists and search lists, importable to Excel/BI for viral topic research, competitor monitoring, KOL screening and comment sentiment. Requires GUAIKEI_API_TOKEN; no login, posting or interaction, public data only. Metered token up to 10,000 rows per call; monthly caps 30 searches, 50 posts, 60 comments - exceeding them returns PLAN_LIMIT (exit code 1, do not retry with the same arguments)."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
